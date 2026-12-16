@@ -1,0 +1,8 @@
+{
+  "name": "Globex updates",
+  "description": "Online Kerala documentation, K-Smart, e-District, and government paperwork assistance for locals in Kerala and NRIs across GCC and Europe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
